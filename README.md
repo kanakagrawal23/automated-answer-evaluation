@@ -39,24 +39,19 @@ Reference Answer + Student Answer
 
 | Model | Pearson ↑ | Spearman ↑ | MSE ↓ |
 |-------|-----------|------------|-------|
-| TF-IDF | — | — | — |
-| USE | — | — | — |
-| RoBERTa | — | — | — |
-| SBERT | — | — | — |
-| **HSLAEF (Proposed)** | **—** | **—** | **—** |
+| TF-IDF | 0.2836 | 0.3662 | 17.8801 |
+| USE | 0.5632 | 0.5644 | 11.0723 |
+| RoBERTa | 0.3428 | 0.3543 | 30.4220 |
+| SBERT | 0.6626 | 0.6520 | 20.5815 |
+| **HSLAEF (Proposed)** | **0.5090** | **0.5399** | **15.1789** |
 
 ### Table 5 — Ablation Study
 
 | Configuration | Pearson | Spearman | MSE |
 |---------------|---------|----------|-----|
-| Semantic Only (SBERT) | — | — | — |
-| Lexical Only (SequenceMatcher) | — | — | — |
-| **HSLAEF (Combined)** | **—** | **—** | **—** |
-
-<!-- After running the notebook, paste your actual numbers above and add plots:
-![Model Comparison](assets/fig6_model_comparison.png)
-![Ablation Study](assets/fig7_ablation.png)
--->
+| Semantic Only (SBERT) | 0.6626 | 0.6520 | 20.5815 |
+| Lexical Only (SequenceMatcher) | 0.2214 | 0.2862 | 12.5810 |
+| **HSLAEF (Combined)** | **0.5090** | **0.5399** | **15.1789** |
 
 ---
 
